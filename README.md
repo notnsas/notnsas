@@ -97,7 +97,7 @@ N-Armed Bandit and Markov Decision Process (MDP) algorithms implemented from scr
 ML model deployment web app with real-time + batch (CSV/Excel) prediction, CSV-join feature, and Pydantic validation — containerized with Docker.
 `Flask` · `Tailwind CSS` · `Pydantic` · `Docker`
 
-#### 🎓 Kerja Praktik — [server](https://github.com/notnsas/kerja-praktik-server) · [client](https://github.com/notnsas/kerja-praktik-client) · [docs](https://github.com/notnsas/kerja-praktik-document)
+#### 🎓 Kerja Praktik — [server](https://github.com/notnsas/kerja-praktik-server) · [client](https://github.com/notnsas/kerja-praktik-client) · [docs](https://github.com/notnsas/kerja-praktik-document) · [deployment](https://kerja-praktik-server.onrender.com/)
 Internship project: deployed the LightGBM dynamic pricing model above into a working Flask + React web application.
 `Python` · `Flask` · `React` · `Vite`
 
@@ -115,6 +115,7 @@ Open-source contribution: built and shipped a source plugin merged into the [LNR
 
 | Project | Link |
 |---|---|
+| Dynamic Pricing Hotel | [https://kerja-praktik-server.onrender.com/](https://kerja-praktik-server.onrender.com/)
 | Pokedex (Full Stack Open CI/CD) | [fs-pokedex-2y8h.onrender.com](https://fs-pokedex-2y8h.onrender.com) |
 | Phonebook App | [fullstack-phonebook-app-j7gn.onrender.com](https://fullstack-phonebook-app-j7gn.onrender.com) |
 | Note App (Next.js) | [note-app-nextjs-kappa.vercel.app](https://note-app-nextjs-kappa.vercel.app) |
