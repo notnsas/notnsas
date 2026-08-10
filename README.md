@@ -105,7 +105,7 @@ Internship project: deployed the LightGBM dynamic pricing model above into a wor
 Personal fork of an open-source React calendar library, developed independently — month/week/day/year views, drag-and-drop, resource views, RFC 5545 recurring events.
 `TypeScript` · 🔗 [ilamy.dev](https://ilamy.dev)
 
-#### 📖 LNReader Plugin — `fucknovelpia`
+#### 📖 LNReader Plugin 
 Open-source contribution: built and shipped a source plugin merged into the [LNReader plugins](https://github.com/LNReader/lnreader-plugins) repository.
 `TypeScript`
 
