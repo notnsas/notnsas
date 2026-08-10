@@ -65,7 +65,7 @@ Data Science undergraduate (GPA 3.88/4.00) with hands-on experience deploying ML
 ### 📌 Featured Projects
 
 #### 🏨 Booking Platform — Hotel PMS SaaS
-Multi-tenant hotel property management platform (booking, availability calendar, dynamic pricing) inspired by Beds24, currently in beta with a real family-owned hotel as first client.
+Multi-tenant hotel property management platform (booking, availability calendar, dynamic pricing) inspired by Beds24, currently in beta.
 `Next.js 16` · `Express` · `Drizzle ORM` · `TanStack Query` · `Docker`
 > Private repo (in active development)
 
