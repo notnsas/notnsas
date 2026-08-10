@@ -2,33 +2,29 @@
 
 # Hi, I'm Rama 👋
 
-**Data Science Student @ Universitas Teknologi Yogyakarta** · Building full-stack products & studying ML foundations from scratch
+**Data Science Student @ Universitas Teknologi Yogyakarta** · Machine Learning · AI · Full-Stack Web Development
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=flat&logo=vercel&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rama-panji-n-c-084992283)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ramapanjinararendra@gmail.com)
 
 </div>
 
 ---
 
-### 🚀 What I'm building
+### 👋 About Me
 
-I'm currently deep in building **a hotel property management SaaS** (Beds24-style booking platform), while also working through ML fundamentals from first principles — implementing papers and coursework models with raw NumPy before reaching for the high-level libraries.
-
-- 🏨 Building **Booking Platform**, a multi-tenant hotel PMS with a real hotel business as beta client
-- 🧠 Studying towards an **AI Research Scientist** path — targeting overseas grad school (S2) via LPDP
-- 🔓 Contributing to **ilamy-calendar**, an open-source React calendar library
-- 🌱 Working through **Full Stack Open** (Univ. of Helsinki) and CS229/CS231N coursework
+Data Science undergraduate (GPA 3.88/4.00) with hands-on experience deploying ML into production — during my internship I built and shipped a LightGBM dynamic pricing model for the hospitality industry, backed by a Flask API and a React dashboard. I like understanding things from first principles (implementing Transformers, classic ML, and RL algorithms from scratch with NumPy) while also building day-to-day with the standard stack — scikit-learn, PyTorch, React, Next.js, Flask, and Docker.
 
 ---
 
 ### 🛠️ Tech Stack
 
 **Languages**
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Frontend**
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -40,16 +36,29 @@ I'm currently deep in building **a hotel property management SaaS** (Beds24-styl
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Drizzle](https://img.shields.io/badge/-Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![REST API](https://img.shields.io/badge/-REST_API-005571?style=flat-square)
 
 **ML / Data Science**
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![LightGBM](https://img.shields.io/badge/-LightGBM-9ACD32?style=flat-square)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LightGBM](https://img.shields.io/badge/-LightGBM-9ACD32?style=flat-square)
 
 **Infra**
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Bun](https://img.shields.io/badge/-Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CI/CD](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+### 💼 Experience
+
+**Data Science Intern** — PT Genius Utama Indonesia · Lombok Utara, Indonesia (Jan 2026 – May 2026)
+- Built a **LightGBM forecasting model** for 12-month-ahead room pricing (2027), including deep data preprocessing & feature engineering
+- Worked closely with hotel management as domain experts to clean and restructure 2 years of historical data into reliable pricing recommendations
+- Built and deployed a **Flask API backend** for real-time model inference
+- Built a **React dashboard** to visualize the 12-month price projections for decision-makers
 
 ---
 
@@ -60,29 +69,45 @@ Multi-tenant hotel property management platform (booking, availability calendar,
 `Next.js 16` · `Express` · `Drizzle ORM` · `TanStack Query` · `Docker`
 > Private repo (in active development)
 
-#### 🗓️ [ilamy-calendar](https://github.com/notnsas/ilamy-calendar)
-Open-source React calendar library — month/week/day/year views, drag-and-drop, resource views, RFC 5545 recurring events.
-`TypeScript` · MIT Licensed · 🔗 [ilamy.dev](https://ilamy.dev)
+#### 🛡️ Fraud Detection Backend
+Backend system for fraud detection, built as an MLOps/software engineering exercise pairing a trained model with a production-style API.
+`Python`
 
-#### 🧠 [attention-is-all-you-need-scratch](https://github.com/notnsas/attention-is-all-you-need-scratch)
-The Transformer architecture implemented from scratch — self-attention, multi-head attention, and positional encoding without high-level ML frameworks.
-`NumPy` / `PyTorch`
+#### 🧠 Transformer From Scratch — [attention-is-all-you-need-scratch](https://github.com/notnsas/attention-is-all-you-need-scratch)
+The Transformer architecture implemented from scratch — self-attention, multi-head attention, and positional encoding.
+`PyTorch`
+
+#### 💬 BERT + LSTM for Aspect-Based Sentiment Analysis
+Hybrid BERT + LSTM model designed for Aspect-Based Sentiment Analysis (ABSA).
+`PyTorch` · `NLP`
+
+#### 👁️ Computer Vision — Fall Detection & Face Recognition
+CNN-based fall detection system, plus fine-tuning MobileFaceNet for classroom face recognition.
+`PyTorch` · `CNN` · `MobileFaceNet`
 
 #### 📐 [cs229-ml-from-scratch](https://github.com/notnsas/cs229-ml-from-scratch)
-Classical ML algorithms (linear/logistic regression, neural nets, manual backpropagation) implemented from scratch following Stanford's CS229.
+Classical ML algorithms — SVM, Neural Networks, LightGBM, and Decision Trees — implemented purely from scratch with NumPy, following Stanford's CS229.
 `NumPy`
 
-#### 🏨 [hotel-demand-forecasting](https://github.com/notnsas/hotel-demand-forecasting)
-Hotel demand/price forecasting exploration — LightGBM-based time-series modeling for occupancy and pricing.
-`Python` · `LightGBM`
+#### 🎰 Reinforcement Learning From Scratch
+N-Armed Bandit and Markov Decision Process (MDP) algorithms implemented from scratch with NumPy.
+`NumPy` · `RL`
 
 #### 🐳 [docker-model-deploy](https://github.com/notnsas/docker-model-deploy)
 ML model deployment web app with real-time + batch (CSV/Excel) prediction, CSV-join feature, and Pydantic validation — containerized with Docker.
 `Flask` · `Tailwind CSS` · `Pydantic` · `Docker`
 
 #### 🎓 Kerja Praktik — [server](https://github.com/notnsas/kerja-praktik-server) · [client](https://github.com/notnsas/kerja-praktik-client) · [docs](https://github.com/notnsas/kerja-praktik-document)
-Internship project deploying an ML forecasting pipeline into a working web application.
-`Python` · `React` · `Vite`
+Internship project: deployed the LightGBM dynamic pricing model above into a working Flask + React web application.
+`Python` · `Flask` · `React` · `Vite`
+
+#### 🗓️ [ilamy-calendar](https://github.com/notnsas/ilamy-calendar) *(independent fork)*
+Personal fork of an open-source React calendar library, developed independently — month/week/day/year views, drag-and-drop, resource views, RFC 5545 recurring events.
+`TypeScript` · 🔗 [ilamy.dev](https://ilamy.dev)
+
+#### 📖 LNReader Plugin — `fucknovelpia`
+Open-source contribution: built and shipped a source plugin merged into the [LNReader plugins](https://github.com/LNReader/lnreader-plugins) repository.
+`TypeScript`
 
 ---
 
@@ -99,19 +124,22 @@ Internship project deploying an ML forecasting pipeline into a working web appli
 
 ---
 
-### 📊 GitHub Stats
+### 🎓 Education & Certifications
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=notnsas&show_icons=true&theme=default&hide_border=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notnsas&layout=compact&hide_border=true" height="165" />
-</div>
+**Universitas Teknologi Yogyakarta** (2023 – present)
+BSc in Data Science — GPA 3.88/4.00 (127 credits)
+
+**Full Stack Open — University of Helsinki** (2026)
+- Full Stack Web Development — 7 ECTS, Grade 5
+- Relational Databases — 1 ECTS
+- Containers — 1 ECTS
 
 ---
 
 ### 📫 Get in touch
 
-Feel free to reach out about collaboration, open-source contributions, or just to talk ML/full-stack dev.
+Feel free to reach out about collaboration, internship/job opportunities, or just to talk ML and full-stack dev.
 
 <div align="center">
-<i>Currently learning: Reinforcement Learning for dynamic pricing systems</i>
+<i>Currently exploring: Reinforcement Learning for dynamic pricing systems</i>
 </div>
