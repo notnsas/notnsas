@@ -1,9 +1,12 @@
 <div align="center">
 
-# Hi, I'm Rama 👋
+# Hi, I'm Rama Panji Nararendra 👋
 
 **Data Science Student @ Universitas Teknologi Yogyakarta** · Machine Learning · AI · Full-Stack Web Development
 
+📧 `rama.5231811033@student.uty.ac.id` · `ramapanjinararendra@gmail.com`
+
+[![ORCID](https://img.shields.io/badge/-ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-8931-6213)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rama-panji-n-c-084992283)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ramapanjinararendra@gmail.com)
 
@@ -115,7 +118,7 @@ Open-source contribution: built and shipped a source plugin merged into the [LNR
 
 | Project | Link |
 |---|---|
-| Dynamic Pricing Hotel | [https://kerja-praktik-server.onrender.com/](https://kerja-praktik-server.onrender.com/)
+| Dynamic Pricing Hotel | [https://kerja-praktik-server.onrender.com/](https://kerja-praktik-server.onrender.com/) |
 | Pokedex (Full Stack Open CI/CD) | [fs-pokedex-2y8h.onrender.com](https://fs-pokedex-2y8h.onrender.com) |
 | Phonebook App | [fullstack-phonebook-app-j7gn.onrender.com](https://fullstack-phonebook-app-j7gn.onrender.com) |
 | Note App (Next.js) | [note-app-nextjs-kappa.vercel.app](https://note-app-nextjs-kappa.vercel.app) |
